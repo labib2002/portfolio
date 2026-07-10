@@ -1,0 +1,319 @@
+{
+  "experiment": {
+    "name": "notif_template_v1",
+    "unit": "user",
+    "variants": {
+      "A": "control template",
+      "B": "new template"
+    },
+    "outcome": "engaged_next_day (binary)",
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "designed_mde_abs": 0.03,
+    "ground_truth": {
+      "base_engagement": 0.18,
+      "true_absolute_lift_B": 0.03,
+      "note": "known because the data is synthetic (data_generator/config.yaml)"
+    }
+  },
+  "observed": {
+    "A": {
+      "n": 249,
+      "engaged": 46,
+      "rate": 0.1847
+    },
+    "B": {
+      "n": 251,
+      "engaged": 50,
+      "rate": 0.1992
+    },
+    "diff_abs": 0.0145
+  },
+  "tests": {
+    "two_proportion_z": {
+      "statistic": 0.411,
+      "p_value": 0.6814,
+      "ci95": [
+        -0.0546,
+        0.0835
+      ]
+    },
+    "welch_t": {
+      "statistic": 0.41,
+      "p_value": 0.6821,
+      "ci95": [
+        -0.0549,
+        0.0838
+      ]
+    },
+    "decision": "FAIL TO REJECT H0 - not significant at alpha=0.05"
+  },
+  "power": {
+    "required_n_per_group": 2787,
+    "required_n_total": 5574,
+    "achieved_power_at_actual_n": 0.1306,
+    "interpretation": "Underpowered by design (500 synthetic users): ~13% power for the designed 3pp lift, so the non-significant result is inconclusive, not evidence of no effect."
+  },
+  "plot_series": {
+    "engagement_by_variant": [
+      {
+        "variant": "A (control)",
+        "rate": 0.1847,
+        "ci95_halfwidth": 0.0482
+      },
+      {
+        "variant": "B (treatment)",
+        "rate": 0.1992,
+        "ci95_halfwidth": 0.0494
+      }
+    ],
+    "power_curve": [
+      {
+        "n_per_group": 100,
+        "power": 0.0763
+      },
+      {
+        "n_per_group": 200,
+        "power": 0.1131
+      },
+      {
+        "n_per_group": 300,
+        "power": 0.1488
+      },
+      {
+        "n_per_group": 400,
+        "power": 0.1842
+      },
+      {
+        "n_per_group": 500,
+        "power": 0.2194
+      },
+      {
+        "n_per_group": 600,
+        "power": 0.2544
+      },
+      {
+        "n_per_group": 700,
+        "power": 0.2889
+      },
+      {
+        "n_per_group": 800,
+        "power": 0.3229
+      },
+      {
+        "n_per_group": 900,
+        "power": 0.3563
+      },
+      {
+        "n_per_group": 1000,
+        "power": 0.3889
+      },
+      {
+        "n_per_group": 1100,
+        "power": 0.4206
+      },
+      {
+        "n_per_group": 1200,
+        "power": 0.4514
+      },
+      {
+        "n_per_group": 1300,
+        "power": 0.4813
+      },
+      {
+        "n_per_group": 1400,
+        "power": 0.5101
+      },
+      {
+        "n_per_group": 1500,
+        "power": 0.5379
+      },
+      {
+        "n_per_group": 1600,
+        "power": 0.5645
+      },
+      {
+        "n_per_group": 1700,
+        "power": 0.5901
+      },
+      {
+        "n_per_group": 1800,
+        "power": 0.6146
+      },
+      {
+        "n_per_group": 1900,
+        "power": 0.638
+      },
+      {
+        "n_per_group": 2000,
+        "power": 0.6603
+      },
+      {
+        "n_per_group": 2100,
+        "power": 0.6815
+      },
+      {
+        "n_per_group": 2200,
+        "power": 0.7016
+      },
+      {
+        "n_per_group": 2300,
+        "power": 0.7207
+      },
+      {
+        "n_per_group": 2400,
+        "power": 0.7389
+      },
+      {
+        "n_per_group": 2500,
+        "power": 0.756
+      },
+      {
+        "n_per_group": 2600,
+        "power": 0.7722
+      },
+      {
+        "n_per_group": 2700,
+        "power": 0.7875
+      },
+      {
+        "n_per_group": 2800,
+        "power": 0.8019
+      },
+      {
+        "n_per_group": 2900,
+        "power": 0.8154
+      },
+      {
+        "n_per_group": 3000,
+        "power": 0.8281
+      },
+      {
+        "n_per_group": 3100,
+        "power": 0.8401
+      },
+      {
+        "n_per_group": 3200,
+        "power": 0.8513
+      },
+      {
+        "n_per_group": 3300,
+        "power": 0.8619
+      },
+      {
+        "n_per_group": 3400,
+        "power": 0.8717
+      },
+      {
+        "n_per_group": 3500,
+        "power": 0.881
+      },
+      {
+        "n_per_group": 3600,
+        "power": 0.8896
+      },
+      {
+        "n_per_group": 3700,
+        "power": 0.8977
+      },
+      {
+        "n_per_group": 3800,
+        "power": 0.9052
+      },
+      {
+        "n_per_group": 3900,
+        "power": 0.9122
+      },
+      {
+        "n_per_group": 4000,
+        "power": 0.9188
+      },
+      {
+        "n_per_group": 4100,
+        "power": 0.9249
+      },
+      {
+        "n_per_group": 4200,
+        "power": 0.9305
+      },
+      {
+        "n_per_group": 4300,
+        "power": 0.9358
+      },
+      {
+        "n_per_group": 4400,
+        "power": 0.9407
+      },
+      {
+        "n_per_group": 4500,
+        "power": 0.9453
+      },
+      {
+        "n_per_group": 4600,
+        "power": 0.9495
+      },
+      {
+        "n_per_group": 4700,
+        "power": 0.9534
+      },
+      {
+        "n_per_group": 4800,
+        "power": 0.957
+      },
+      {
+        "n_per_group": 4900,
+        "power": 0.9604
+      },
+      {
+        "n_per_group": 5000,
+        "power": 0.9635
+      },
+      {
+        "n_per_group": 5100,
+        "power": 0.9664
+      },
+      {
+        "n_per_group": 5200,
+        "power": 0.9691
+      },
+      {
+        "n_per_group": 5300,
+        "power": 0.9716
+      },
+      {
+        "n_per_group": 5400,
+        "power": 0.9738
+      },
+      {
+        "n_per_group": 5500,
+        "power": 0.9759
+      },
+      {
+        "n_per_group": 5600,
+        "power": 0.9779
+      },
+      {
+        "n_per_group": 5700,
+        "power": 0.9797
+      },
+      {
+        "n_per_group": 5800,
+        "power": 0.9813
+      },
+      {
+        "n_per_group": 5900,
+        "power": 0.9829
+      }
+    ],
+    "power_curve_refs": {
+      "target_power": 0.8,
+      "required_n_per_group": 2787,
+      "actual_n_per_group": 249
+    }
+  },
+  "provenance": {
+    "recomputed_from": "experiment_assignment.parquet (seed 42 regeneration)",
+    "stats_functions": "repo analysis/ab_test/stats.py imported directly (z-test, Welch t, power formulas)",
+    "matches_committed_results_md": true
+  }
+}

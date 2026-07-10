@@ -1,0 +1,77 @@
+{
+  "project": "gulf-health-lakehouse",
+  "repo": "github.com/labib2002/gulf-health-lakehouse",
+  "repo_commit": "098a3ed93c879826d4b6a417f5a7c24b0597247f",
+  "synthetic_data_disclaimer": "All data is 100% synthetic (numpy + Faker, seeded). No real user data.",
+  "generator": {
+    "seed": 42,
+    "users": 500,
+    "history_months": 18,
+    "history_start": "2024-07-10",
+    "history_end": "2025-12-31",
+    "rows_generated": {
+      "dim_device": 4,
+      "dim_user": 500,
+      "user_attr_history": 1503,
+      "daily_activity": 270000,
+      "intraday_hr": 6480000,
+      "body_scan": 22521,
+      "nutrition_log": 481023,
+      "experiment_assignment": 500
+    },
+    "total_rows": 7256051
+  },
+  "dbt": {
+    "models_total": 15,
+    "models_by_layer": {
+      "staging_views": 7,
+      "intermediate_ephemeral": 2,
+      "marts_tables": 6
+    },
+    "marts": [
+      "dim_user",
+      "dim_user_scd2",
+      "dim_device",
+      "fct_daily_activity",
+      "fct_body_scan",
+      "fct_nutrition"
+    ],
+    "snapshots": 1,
+    "seeds": 1,
+    "seed_rows_dim_date": 1096,
+    "sources": 8,
+    "data_tests_total": 67,
+    "data_tests_by_kind": {
+      "staging_schema_tests": 29,
+      "marts_schema_tests": 31,
+      "seed_schema_tests": 4,
+      "singular_tests": 3
+    },
+    "custom_generic_tests": 1,
+    "incremental_models": 1,
+    "note": "counts from file inspection at the pinned commit; README's '14 models, 59 tests' predates the current tree"
+  },
+  "orchestration": {
+    "airflow_dags": 2,
+    "dag_ids": [
+      "health_pipeline",
+      "retry_demo"
+    ]
+  },
+  "platform": {
+    "makefile_targets": 27,
+    "docker_compose_files": 3,
+    "adrs": 8,
+    "pytest_test_functions": 21,
+    "stack": [
+      "Python 3.11",
+      "PostgreSQL 16",
+      "dbt-core 1.8",
+      "Airflow 2.9",
+      "Kafka (KRaft)",
+      "PySpark 3.5",
+      "BigQuery",
+      "Docker"
+    ]
+  }
+}

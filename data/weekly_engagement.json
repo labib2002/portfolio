@@ -1,0 +1,782 @@
+[
+  {
+    "iso_week": "2024-W28",
+    "week_start": "2024-07-08",
+    "days_in_data": 5,
+    "active_users": 500,
+    "avg_daily_health_score": 79.15,
+    "avg_rolling_30d_score": 78.5,
+    "avg_steps": 7445.5,
+    "hit_step_goal_rate": 0.166
+  },
+  {
+    "iso_week": "2024-W29",
+    "week_start": "2024-07-15",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.77,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7284.4,
+    "hit_step_goal_rate": 0.1434
+  },
+  {
+    "iso_week": "2024-W30",
+    "week_start": "2024-07-22",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.7,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7286.0,
+    "hit_step_goal_rate": 0.1449
+  },
+  {
+    "iso_week": "2024-W31",
+    "week_start": "2024-07-29",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.72,
+    "avg_rolling_30d_score": 78.72,
+    "avg_steps": 7297.3,
+    "hit_step_goal_rate": 0.1389
+  },
+  {
+    "iso_week": "2024-W32",
+    "week_start": "2024-08-05",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.65,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7309.8,
+    "hit_step_goal_rate": 0.1443
+  },
+  {
+    "iso_week": "2024-W33",
+    "week_start": "2024-08-12",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.89,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7342.4,
+    "hit_step_goal_rate": 0.1426
+  },
+  {
+    "iso_week": "2024-W34",
+    "week_start": "2024-08-19",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.65,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7264.9,
+    "hit_step_goal_rate": 0.1369
+  },
+  {
+    "iso_week": "2024-W35",
+    "week_start": "2024-08-26",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.62,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7286.3,
+    "hit_step_goal_rate": 0.1457
+  },
+  {
+    "iso_week": "2024-W36",
+    "week_start": "2024-09-02",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.81,
+    "avg_rolling_30d_score": 78.71,
+    "avg_steps": 7312.8,
+    "hit_step_goal_rate": 0.14
+  },
+  {
+    "iso_week": "2024-W37",
+    "week_start": "2024-09-09",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.74,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7301.0,
+    "hit_step_goal_rate": 0.1389
+  },
+  {
+    "iso_week": "2024-W38",
+    "week_start": "2024-09-16",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.87,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7357.8,
+    "hit_step_goal_rate": 0.1554
+  },
+  {
+    "iso_week": "2024-W39",
+    "week_start": "2024-09-23",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.74,
+    "avg_rolling_30d_score": 78.79,
+    "avg_steps": 7309.6,
+    "hit_step_goal_rate": 0.1511
+  },
+  {
+    "iso_week": "2024-W40",
+    "week_start": "2024-09-30",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.75,
+    "avg_rolling_30d_score": 78.79,
+    "avg_steps": 7306.0,
+    "hit_step_goal_rate": 0.1351
+  },
+  {
+    "iso_week": "2024-W41",
+    "week_start": "2024-10-07",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.67,
+    "avg_rolling_30d_score": 78.75,
+    "avg_steps": 7265.5,
+    "hit_step_goal_rate": 0.1406
+  },
+  {
+    "iso_week": "2024-W42",
+    "week_start": "2024-10-14",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.66,
+    "avg_rolling_30d_score": 78.72,
+    "avg_steps": 7287.3,
+    "hit_step_goal_rate": 0.1437
+  },
+  {
+    "iso_week": "2024-W43",
+    "week_start": "2024-10-21",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.78,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7317.8,
+    "hit_step_goal_rate": 0.148
+  },
+  {
+    "iso_week": "2024-W44",
+    "week_start": "2024-10-28",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.68,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7299.9,
+    "hit_step_goal_rate": 0.146
+  },
+  {
+    "iso_week": "2024-W45",
+    "week_start": "2024-11-04",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.77,
+    "avg_rolling_30d_score": 78.72,
+    "avg_steps": 7309.0,
+    "hit_step_goal_rate": 0.1457
+  },
+  {
+    "iso_week": "2024-W46",
+    "week_start": "2024-11-11",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.76,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7303.1,
+    "hit_step_goal_rate": 0.14
+  },
+  {
+    "iso_week": "2024-W47",
+    "week_start": "2024-11-18",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.84,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7336.5,
+    "hit_step_goal_rate": 0.1506
+  },
+  {
+    "iso_week": "2024-W48",
+    "week_start": "2024-11-25",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.75,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7308.6,
+    "hit_step_goal_rate": 0.1426
+  },
+  {
+    "iso_week": "2024-W49",
+    "week_start": "2024-12-02",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.7,
+    "avg_rolling_30d_score": 78.77,
+    "avg_steps": 7311.3,
+    "hit_step_goal_rate": 0.1506
+  },
+  {
+    "iso_week": "2024-W50",
+    "week_start": "2024-12-09",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.8,
+    "avg_rolling_30d_score": 78.77,
+    "avg_steps": 7332.2,
+    "hit_step_goal_rate": 0.1466
+  },
+  {
+    "iso_week": "2024-W51",
+    "week_start": "2024-12-16",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.64,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7268.2,
+    "hit_step_goal_rate": 0.14
+  },
+  {
+    "iso_week": "2024-W52",
+    "week_start": "2024-12-23",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.92,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7342.9,
+    "hit_step_goal_rate": 0.148
+  },
+  {
+    "iso_week": "2025-W01",
+    "week_start": "2024-12-30",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.79,
+    "avg_rolling_30d_score": 78.78,
+    "avg_steps": 7320.3,
+    "hit_step_goal_rate": 0.1514
+  },
+  {
+    "iso_week": "2025-W02",
+    "week_start": "2025-01-06",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.89,
+    "avg_rolling_30d_score": 78.8,
+    "avg_steps": 7299.2,
+    "hit_step_goal_rate": 0.1457
+  },
+  {
+    "iso_week": "2025-W03",
+    "week_start": "2025-01-13",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.96,
+    "avg_rolling_30d_score": 78.85,
+    "avg_steps": 7344.4,
+    "hit_step_goal_rate": 0.148
+  },
+  {
+    "iso_week": "2025-W04",
+    "week_start": "2025-01-20",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.96,
+    "avg_rolling_30d_score": 78.88,
+    "avg_steps": 7335.7,
+    "hit_step_goal_rate": 0.1406
+  },
+  {
+    "iso_week": "2025-W05",
+    "week_start": "2025-01-27",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.97,
+    "avg_rolling_30d_score": 78.9,
+    "avg_steps": 7338.2,
+    "hit_step_goal_rate": 0.1449
+  },
+  {
+    "iso_week": "2025-W06",
+    "week_start": "2025-02-03",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.63,
+    "avg_rolling_30d_score": 78.91,
+    "avg_steps": 7256.9,
+    "hit_step_goal_rate": 0.1354
+  },
+  {
+    "iso_week": "2025-W07",
+    "week_start": "2025-02-10",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.46,
+    "avg_rolling_30d_score": 78.83,
+    "avg_steps": 7255.4,
+    "hit_step_goal_rate": 0.1391
+  },
+  {
+    "iso_week": "2025-W08",
+    "week_start": "2025-02-17",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.71,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7294.3,
+    "hit_step_goal_rate": 0.1446
+  },
+  {
+    "iso_week": "2025-W09",
+    "week_start": "2025-02-24",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.75,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7267.9,
+    "hit_step_goal_rate": 0.1383
+  },
+  {
+    "iso_week": "2025-W10",
+    "week_start": "2025-03-03",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.73,
+    "avg_rolling_30d_score": 78.66,
+    "avg_steps": 7323.1,
+    "hit_step_goal_rate": 0.1457
+  },
+  {
+    "iso_week": "2025-W11",
+    "week_start": "2025-03-10",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.76,
+    "avg_rolling_30d_score": 78.69,
+    "avg_steps": 7295.4,
+    "hit_step_goal_rate": 0.1406
+  },
+  {
+    "iso_week": "2025-W12",
+    "week_start": "2025-03-17",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.63,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7254.1,
+    "hit_step_goal_rate": 0.1414
+  },
+  {
+    "iso_week": "2025-W13",
+    "week_start": "2025-03-24",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.55,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7265.4,
+    "hit_step_goal_rate": 0.1471
+  },
+  {
+    "iso_week": "2025-W14",
+    "week_start": "2025-03-31",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.63,
+    "avg_rolling_30d_score": 78.65,
+    "avg_steps": 7306.3,
+    "hit_step_goal_rate": 0.1437
+  },
+  {
+    "iso_week": "2025-W15",
+    "week_start": "2025-04-07",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.85,
+    "avg_rolling_30d_score": 78.68,
+    "avg_steps": 7326.8,
+    "hit_step_goal_rate": 0.1486
+  },
+  {
+    "iso_week": "2025-W16",
+    "week_start": "2025-04-14",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.83,
+    "avg_rolling_30d_score": 78.69,
+    "avg_steps": 7338.5,
+    "hit_step_goal_rate": 0.148
+  },
+  {
+    "iso_week": "2025-W17",
+    "week_start": "2025-04-21",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.62,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7274.5,
+    "hit_step_goal_rate": 0.1417
+  },
+  {
+    "iso_week": "2025-W18",
+    "week_start": "2025-04-28",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.88,
+    "avg_rolling_30d_score": 78.77,
+    "avg_steps": 7314.5,
+    "hit_step_goal_rate": 0.1383
+  },
+  {
+    "iso_week": "2025-W19",
+    "week_start": "2025-05-05",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.7,
+    "avg_rolling_30d_score": 78.78,
+    "avg_steps": 7287.7,
+    "hit_step_goal_rate": 0.1391
+  },
+  {
+    "iso_week": "2025-W20",
+    "week_start": "2025-05-12",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 79.06,
+    "avg_rolling_30d_score": 78.79,
+    "avg_steps": 7378.8,
+    "hit_step_goal_rate": 0.1494
+  },
+  {
+    "iso_week": "2025-W21",
+    "week_start": "2025-05-19",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.88,
+    "avg_rolling_30d_score": 78.84,
+    "avg_steps": 7339.9,
+    "hit_step_goal_rate": 0.1537
+  },
+  {
+    "iso_week": "2025-W22",
+    "week_start": "2025-05-26",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.86,
+    "avg_rolling_30d_score": 78.88,
+    "avg_steps": 7300.2,
+    "hit_step_goal_rate": 0.1414
+  },
+  {
+    "iso_week": "2025-W23",
+    "week_start": "2025-06-02",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.61,
+    "avg_rolling_30d_score": 78.83,
+    "avg_steps": 7290.9,
+    "hit_step_goal_rate": 0.1446
+  },
+  {
+    "iso_week": "2025-W24",
+    "week_start": "2025-06-09",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.72,
+    "avg_rolling_30d_score": 78.8,
+    "avg_steps": 7289.4,
+    "hit_step_goal_rate": 0.1377
+  },
+  {
+    "iso_week": "2025-W25",
+    "week_start": "2025-06-16",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.78,
+    "avg_rolling_30d_score": 78.77,
+    "avg_steps": 7319.9,
+    "hit_step_goal_rate": 0.1517
+  },
+  {
+    "iso_week": "2025-W26",
+    "week_start": "2025-06-23",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.52,
+    "avg_rolling_30d_score": 78.71,
+    "avg_steps": 7251.5,
+    "hit_step_goal_rate": 0.1337
+  },
+  {
+    "iso_week": "2025-W27",
+    "week_start": "2025-06-30",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.72,
+    "avg_rolling_30d_score": 78.66,
+    "avg_steps": 7312.8,
+    "hit_step_goal_rate": 0.1426
+  },
+  {
+    "iso_week": "2025-W28",
+    "week_start": "2025-07-07",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.71,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7269.6,
+    "hit_step_goal_rate": 0.1397
+  },
+  {
+    "iso_week": "2025-W29",
+    "week_start": "2025-07-14",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.7,
+    "avg_rolling_30d_score": 78.68,
+    "avg_steps": 7286.2,
+    "hit_step_goal_rate": 0.1437
+  },
+  {
+    "iso_week": "2025-W30",
+    "week_start": "2025-07-21",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.81,
+    "avg_rolling_30d_score": 78.67,
+    "avg_steps": 7312.0,
+    "hit_step_goal_rate": 0.1506
+  },
+  {
+    "iso_week": "2025-W31",
+    "week_start": "2025-07-28",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.83,
+    "avg_rolling_30d_score": 78.75,
+    "avg_steps": 7331.5,
+    "hit_step_goal_rate": 0.1414
+  },
+  {
+    "iso_week": "2025-W32",
+    "week_start": "2025-08-04",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.72,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7305.2,
+    "hit_step_goal_rate": 0.1483
+  },
+  {
+    "iso_week": "2025-W33",
+    "week_start": "2025-08-11",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.59,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7263.8,
+    "hit_step_goal_rate": 0.142
+  },
+  {
+    "iso_week": "2025-W34",
+    "week_start": "2025-08-18",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.74,
+    "avg_rolling_30d_score": 78.74,
+    "avg_steps": 7296.0,
+    "hit_step_goal_rate": 0.1414
+  },
+  {
+    "iso_week": "2025-W35",
+    "week_start": "2025-08-25",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.83,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7303.8,
+    "hit_step_goal_rate": 0.1434
+  },
+  {
+    "iso_week": "2025-W36",
+    "week_start": "2025-09-01",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.91,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7342.4,
+    "hit_step_goal_rate": 0.1494
+  },
+  {
+    "iso_week": "2025-W37",
+    "week_start": "2025-09-08",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.63,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7273.0,
+    "hit_step_goal_rate": 0.144
+  },
+  {
+    "iso_week": "2025-W38",
+    "week_start": "2025-09-15",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.84,
+    "avg_rolling_30d_score": 78.78,
+    "avg_steps": 7326.0,
+    "hit_step_goal_rate": 0.1523
+  },
+  {
+    "iso_week": "2025-W39",
+    "week_start": "2025-09-22",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.64,
+    "avg_rolling_30d_score": 78.78,
+    "avg_steps": 7300.1,
+    "hit_step_goal_rate": 0.1449
+  },
+  {
+    "iso_week": "2025-W40",
+    "week_start": "2025-09-29",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.82,
+    "avg_rolling_30d_score": 78.73,
+    "avg_steps": 7314.2,
+    "hit_step_goal_rate": 0.1417
+  },
+  {
+    "iso_week": "2025-W41",
+    "week_start": "2025-10-06",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.83,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7303.3,
+    "hit_step_goal_rate": 0.1434
+  },
+  {
+    "iso_week": "2025-W42",
+    "week_start": "2025-10-13",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.73,
+    "avg_rolling_30d_score": 78.77,
+    "avg_steps": 7319.7,
+    "hit_step_goal_rate": 0.1463
+  },
+  {
+    "iso_week": "2025-W43",
+    "week_start": "2025-10-20",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.72,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7309.4,
+    "hit_step_goal_rate": 0.1483
+  },
+  {
+    "iso_week": "2025-W44",
+    "week_start": "2025-10-27",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.78,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7306.7,
+    "hit_step_goal_rate": 0.1397
+  },
+  {
+    "iso_week": "2025-W45",
+    "week_start": "2025-11-03",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.83,
+    "avg_rolling_30d_score": 78.76,
+    "avg_steps": 7346.2,
+    "hit_step_goal_rate": 0.1483
+  },
+  {
+    "iso_week": "2025-W46",
+    "week_start": "2025-11-10",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.74,
+    "avg_rolling_30d_score": 78.77,
+    "avg_steps": 7312.4,
+    "hit_step_goal_rate": 0.14
+  },
+  {
+    "iso_week": "2025-W47",
+    "week_start": "2025-11-17",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.58,
+    "avg_rolling_30d_score": 78.78,
+    "avg_steps": 7273.1,
+    "hit_step_goal_rate": 0.14
+  },
+  {
+    "iso_week": "2025-W48",
+    "week_start": "2025-11-24",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.71,
+    "avg_rolling_30d_score": 78.72,
+    "avg_steps": 7287.1,
+    "hit_step_goal_rate": 0.1369
+  },
+  {
+    "iso_week": "2025-W49",
+    "week_start": "2025-12-01",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.68,
+    "avg_rolling_30d_score": 78.72,
+    "avg_steps": 7291.8,
+    "hit_step_goal_rate": 0.1431
+  },
+  {
+    "iso_week": "2025-W50",
+    "week_start": "2025-12-08",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.85,
+    "avg_rolling_30d_score": 78.69,
+    "avg_steps": 7326.5,
+    "hit_step_goal_rate": 0.146
+  },
+  {
+    "iso_week": "2025-W51",
+    "week_start": "2025-12-15",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.65,
+    "avg_rolling_30d_score": 78.68,
+    "avg_steps": 7260.2,
+    "hit_step_goal_rate": 0.1391
+  },
+  {
+    "iso_week": "2025-W52",
+    "week_start": "2025-12-22",
+    "days_in_data": 7,
+    "active_users": 500,
+    "avg_daily_health_score": 78.72,
+    "avg_rolling_30d_score": 78.75,
+    "avg_steps": 7306.7,
+    "hit_step_goal_rate": 0.1534
+  },
+  {
+    "iso_week": "2026-W01",
+    "week_start": "2025-12-29",
+    "days_in_data": 3,
+    "active_users": 500,
+    "avg_daily_health_score": 77.91,
+    "avg_rolling_30d_score": 78.7,
+    "avg_steps": 7084.4,
+    "hit_step_goal_rate": 0.1247
+  }
+]

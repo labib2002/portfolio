@@ -1,0 +1,275 @@
+{
+  "note": "Signup-cohort retention grid intentionally skipped: the generator assigns every user the same signup_date (history start, 2024-07-10), so there is exactly one cohort with 100% retention — no signal. Fallback per spec: monthly active users segmented by membership tier as of month end, resolved point-in-time through the SCD2 spans (mirrors dim_user_scd2 valid_from/valid_to logic).",
+  "monthly_active_users_by_tier": [
+    {
+      "month": "2024-07",
+      "tier": "free",
+      "active_users": 460
+    },
+    {
+      "month": "2024-07",
+      "tier": "plus",
+      "active_users": 39
+    },
+    {
+      "month": "2024-07",
+      "tier": "pro",
+      "active_users": 1
+    },
+    {
+      "month": "2024-08",
+      "tier": "free",
+      "active_users": 403
+    },
+    {
+      "month": "2024-08",
+      "tier": "plus",
+      "active_users": 92
+    },
+    {
+      "month": "2024-08",
+      "tier": "pro",
+      "active_users": 5
+    },
+    {
+      "month": "2024-09",
+      "tier": "free",
+      "active_users": 368
+    },
+    {
+      "month": "2024-09",
+      "tier": "plus",
+      "active_users": 114
+    },
+    {
+      "month": "2024-09",
+      "tier": "pro",
+      "active_users": 18
+    },
+    {
+      "month": "2024-10",
+      "tier": "free",
+      "active_users": 324
+    },
+    {
+      "month": "2024-10",
+      "tier": "plus",
+      "active_users": 155
+    },
+    {
+      "month": "2024-10",
+      "tier": "pro",
+      "active_users": 21
+    },
+    {
+      "month": "2024-11",
+      "tier": "free",
+      "active_users": 269
+    },
+    {
+      "month": "2024-11",
+      "tier": "plus",
+      "active_users": 192
+    },
+    {
+      "month": "2024-11",
+      "tier": "pro",
+      "active_users": 39
+    },
+    {
+      "month": "2024-12",
+      "tier": "free",
+      "active_users": 225
+    },
+    {
+      "month": "2024-12",
+      "tier": "plus",
+      "active_users": 218
+    },
+    {
+      "month": "2024-12",
+      "tier": "pro",
+      "active_users": 57
+    },
+    {
+      "month": "2025-01",
+      "tier": "free",
+      "active_users": 205
+    },
+    {
+      "month": "2025-01",
+      "tier": "plus",
+      "active_users": 220
+    },
+    {
+      "month": "2025-01",
+      "tier": "pro",
+      "active_users": 75
+    },
+    {
+      "month": "2025-02",
+      "tier": "free",
+      "active_users": 168
+    },
+    {
+      "month": "2025-02",
+      "tier": "plus",
+      "active_users": 240
+    },
+    {
+      "month": "2025-02",
+      "tier": "pro",
+      "active_users": 92
+    },
+    {
+      "month": "2025-03",
+      "tier": "free",
+      "active_users": 142
+    },
+    {
+      "month": "2025-03",
+      "tier": "plus",
+      "active_users": 240
+    },
+    {
+      "month": "2025-03",
+      "tier": "pro",
+      "active_users": 118
+    },
+    {
+      "month": "2025-04",
+      "tier": "free",
+      "active_users": 125
+    },
+    {
+      "month": "2025-04",
+      "tier": "plus",
+      "active_users": 228
+    },
+    {
+      "month": "2025-04",
+      "tier": "pro",
+      "active_users": 147
+    },
+    {
+      "month": "2025-05",
+      "tier": "free",
+      "active_users": 108
+    },
+    {
+      "month": "2025-05",
+      "tier": "plus",
+      "active_users": 221
+    },
+    {
+      "month": "2025-05",
+      "tier": "pro",
+      "active_users": 171
+    },
+    {
+      "month": "2025-06",
+      "tier": "free",
+      "active_users": 90
+    },
+    {
+      "month": "2025-06",
+      "tier": "plus",
+      "active_users": 218
+    },
+    {
+      "month": "2025-06",
+      "tier": "pro",
+      "active_users": 192
+    },
+    {
+      "month": "2025-07",
+      "tier": "free",
+      "active_users": 72
+    },
+    {
+      "month": "2025-07",
+      "tier": "plus",
+      "active_users": 206
+    },
+    {
+      "month": "2025-07",
+      "tier": "pro",
+      "active_users": 222
+    },
+    {
+      "month": "2025-08",
+      "tier": "free",
+      "active_users": 50
+    },
+    {
+      "month": "2025-08",
+      "tier": "plus",
+      "active_users": 213
+    },
+    {
+      "month": "2025-08",
+      "tier": "pro",
+      "active_users": 237
+    },
+    {
+      "month": "2025-09",
+      "tier": "free",
+      "active_users": 36
+    },
+    {
+      "month": "2025-09",
+      "tier": "plus",
+      "active_users": 197
+    },
+    {
+      "month": "2025-09",
+      "tier": "pro",
+      "active_users": 267
+    },
+    {
+      "month": "2025-10",
+      "tier": "free",
+      "active_users": 21
+    },
+    {
+      "month": "2025-10",
+      "tier": "plus",
+      "active_users": 192
+    },
+    {
+      "month": "2025-10",
+      "tier": "pro",
+      "active_users": 287
+    },
+    {
+      "month": "2025-11",
+      "tier": "free",
+      "active_users": 9
+    },
+    {
+      "month": "2025-11",
+      "tier": "plus",
+      "active_users": 187
+    },
+    {
+      "month": "2025-11",
+      "tier": "pro",
+      "active_users": 304
+    },
+    {
+      "month": "2025-12",
+      "tier": "free",
+      "active_users": 2
+    },
+    {
+      "month": "2025-12",
+      "tier": "plus",
+      "active_users": 167
+    },
+    {
+      "month": "2025-12",
+      "tier": "pro",
+      "active_users": 331
+    }
+  ]
+}

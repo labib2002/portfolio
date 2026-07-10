@@ -1,0 +1,181 @@
+{
+  "duration_histogram": [
+    {
+      "minutes_from": 180,
+      "minutes_to": 210,
+      "label": "3.0-3.5h",
+      "count": 0,
+      "share": 0.0
+    },
+    {
+      "minutes_from": 210,
+      "minutes_to": 240,
+      "label": "3.5-4.0h",
+      "count": 4,
+      "share": 1e-05
+    },
+    {
+      "minutes_from": 240,
+      "minutes_to": 270,
+      "label": "4.0-4.5h",
+      "count": 95,
+      "share": 0.00035
+    },
+    {
+      "minutes_from": 270,
+      "minutes_to": 300,
+      "label": "4.5-5.0h",
+      "count": 927,
+      "share": 0.00343
+    },
+    {
+      "minutes_from": 300,
+      "minutes_to": 330,
+      "label": "5.0-5.5h",
+      "count": 4957,
+      "share": 0.01836
+    },
+    {
+      "minutes_from": 330,
+      "minutes_to": 360,
+      "label": "5.5-6.0h",
+      "count": 18250,
+      "share": 0.06759
+    },
+    {
+      "minutes_from": 360,
+      "minutes_to": 390,
+      "label": "6.0-6.5h",
+      "count": 43107,
+      "share": 0.15966
+    },
+    {
+      "minutes_from": 390,
+      "minutes_to": 420,
+      "label": "6.5-7.0h",
+      "count": 66751,
+      "share": 0.24723
+    },
+    {
+      "minutes_from": 420,
+      "minutes_to": 450,
+      "label": "7.0-7.5h",
+      "count": 66651,
+      "share": 0.24686
+    },
+    {
+      "minutes_from": 450,
+      "minutes_to": 480,
+      "label": "7.5-8.0h",
+      "count": 44053,
+      "share": 0.16316
+    },
+    {
+      "minutes_from": 480,
+      "minutes_to": 510,
+      "label": "8.0-8.5h",
+      "count": 18938,
+      "share": 0.07014
+    },
+    {
+      "minutes_from": 510,
+      "minutes_to": 540,
+      "label": "8.5-9.0h",
+      "count": 5184,
+      "share": 0.0192
+    },
+    {
+      "minutes_from": 540,
+      "minutes_to": 570,
+      "label": "9.0-9.5h",
+      "count": 969,
+      "share": 0.00359
+    },
+    {
+      "minutes_from": 570,
+      "minutes_to": 600,
+      "label": "9.5-10.0h",
+      "count": 105,
+      "share": 0.00039
+    },
+    {
+      "minutes_from": 600,
+      "minutes_to": 630,
+      "label": "10.0-10.5h",
+      "count": 9,
+      "share": 3e-05
+    },
+    {
+      "minutes_from": 630,
+      "minutes_to": 660,
+      "label": "10.5-11.0h",
+      "count": 0,
+      "share": 0.0
+    }
+  ],
+  "avg_sleep_by_day_of_week": [
+    {
+      "dow": 0,
+      "day": "Mon",
+      "avg_sleep_hours": 7.0,
+      "avg_deep_minutes": 75.6,
+      "avg_rem_minutes": 94.5,
+      "avg_light_minutes": 249.8,
+      "avg_restorative_sleep_ratio": 0.405
+    },
+    {
+      "dow": 1,
+      "day": "Tue",
+      "avg_sleep_hours": 7.0,
+      "avg_deep_minutes": 75.6,
+      "avg_rem_minutes": 94.5,
+      "avg_light_minutes": 249.9,
+      "avg_restorative_sleep_ratio": 0.4049
+    },
+    {
+      "dow": 2,
+      "day": "Wed",
+      "avg_sleep_hours": 7.01,
+      "avg_deep_minutes": 75.6,
+      "avg_rem_minutes": 94.6,
+      "avg_light_minutes": 250.2,
+      "avg_restorative_sleep_ratio": 0.4049
+    },
+    {
+      "dow": 3,
+      "day": "Thu",
+      "avg_sleep_hours": 7.0,
+      "avg_deep_minutes": 75.5,
+      "avg_rem_minutes": 94.5,
+      "avg_light_minutes": 249.9,
+      "avg_restorative_sleep_ratio": 0.4049
+    },
+    {
+      "dow": 4,
+      "day": "Fri",
+      "avg_sleep_hours": 7.0,
+      "avg_deep_minutes": 75.4,
+      "avg_rem_minutes": 94.4,
+      "avg_light_minutes": 249.8,
+      "avg_restorative_sleep_ratio": 0.4047
+    },
+    {
+      "dow": 5,
+      "day": "Sat",
+      "avg_sleep_hours": 7.0,
+      "avg_deep_minutes": 75.5,
+      "avg_rem_minutes": 94.4,
+      "avg_light_minutes": 249.9,
+      "avg_restorative_sleep_ratio": 0.4048
+    },
+    {
+      "dow": 6,
+      "day": "Sun",
+      "avg_sleep_hours": 7.0,
+      "avg_deep_minutes": 75.6,
+      "avg_rem_minutes": 94.5,
+      "avg_light_minutes": 250.0,
+      "avg_restorative_sleep_ratio": 0.4049
+    }
+  ]
+}

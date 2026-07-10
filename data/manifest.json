@@ -1,0 +1,206 @@
+{
+  "project": "gulf-health-lakehouse portfolio dashboard extracts",
+  "generated_at_utc": "2026-07-10T20:11:04Z",
+  "synthetic_data_disclaimer": "All figures derive from 100% synthetic, seeded data (numpy + Faker). No real user data.",
+  "provenance": {
+    "path": "B (no Docker daemon available)",
+    "method": "Ran the repo's data generator directly (python -m data_generator.generate) at FULL scale — seed 42, 500 users, 18 months (2024-07-10..2025-12-31) — with the repo's pinned dependency versions on Python 3.11.9, then mirrored the dbt mart SQL and the PySpark health-score formulas in pandas/numpy to compute aggregates. Raw parquet == dbt raw sources (the Postgres loader is a verbatim replace-load), and staging models are pure casts, so mart-grain logic applies directly.",
+    "repo_commit": "098a3ed93c879826d4b6a417f5a7c24b0597247f",
+    "generator_config": {
+      "seed": 42,
+      "users": 500,
+      "history_months": 18,
+      "end_date": "2025-12-31"
+    },
+    "rows_generated": {
+      "dim_device": 4,
+      "dim_user": 500,
+      "user_attr_history": 1503,
+      "daily_activity": 270000,
+      "intraday_hr": 6480000,
+      "body_scan": 22521,
+      "nutrition_log": 481023,
+      "experiment_assignment": 500
+    },
+    "aggregation_runtime_seconds": 3.6,
+    "known_deviations": [
+      "Aggregates computed in pandas/numpy from raw parquet instead of SQL over Postgres marts (Path B); model SQL mirrored 1:1 as documented per file.",
+      "fct_daily_activity is incremental in dbt; a from-scratch build (full-refresh) is equivalent and is what is mirrored.",
+      "SQL/Spark ROUND is half-away-from-zero; replicated explicitly (numpy default is banker's rounding).",
+      "intraday_hr has no dbt mart (declared source only); hr_distribution intraday series aggregates the raw source.",
+      "Health score comes from the PySpark batch job (batch/spark/rolling_health_score.py), not a dbt mart; its formulas were reproduced exactly.",
+      "Signup-cohort retention grid skipped: all users share one signup_date (see user_cohorts.json note).",
+      "SCD2 open-span sentinel capped at 2262-04-11 (pandas ns-timestamp max) instead of 9999-12-31; comparison semantics unchanged."
+    ]
+  },
+  "files": [
+    {
+      "file": "daily_activity.json",
+      "description": "Daily platform activity: distinct active users plus average steps, calories burned, sleep hours, resting HR, 10k-step goal attainment rate, and restorative-sleep ratio. NOTE: every synthetic user has a wearable row every day, so active_users is flat at the user count by construction.",
+      "mirrors": "fct_daily_activity (incl. int_activity_enriched derived fields), aggregated to one row per activity_date",
+      "produced_by": "generator daily_activity -> mirrored dbt logic in pandas -> groupby(activity_date)",
+      "rows": {
+        "rows": 540
+      },
+      "schema": {
+        "date": "activity_date (YYYY-MM-DD)",
+        "active_users": "count of distinct user_id with an activity row that day",
+        "avg_steps": "mean steps",
+        "avg_calories": "mean calories burned (BMR + activity)",
+        "avg_sleep_hours": "mean sleep_minutes / 60",
+        "avg_resting_hr": "mean resting heart rate (bpm)",
+        "hit_step_goal_rate": "share of user-days with steps >= 10000 (0..1)",
+        "avg_restorative_sleep_ratio": "mean of round((deep+rem)/sleep, 3) (0..1)"
+      },
+      "bytes": 137948,
+      "sha256": "3da5ad514575086d"
+    },
+    {
+      "file": "weekly_engagement.json",
+      "description": "Weekly engagement: active users and the composite 0-100 health score (daily and trailing-30-day averages), by ISO week. First/last weeks may be partial (see days_in_data). The dbt marts have no health-score model; the composite score reproduces the repo's PySpark batch job formula exactly.",
+      "mirrors": "fct_daily_activity aggregated to ISO week; health score mirrors batch/spark/rolling_health_score.py (daily_subscore + 30-row trailing window per user)",
+      "produced_by": "generator daily_activity -> Spark score formulas in pandas -> groupby(ISO week)",
+      "rows": {
+        "rows": 78
+      },
+      "schema": {
+        "iso_week": "ISO year-week (YYYY-Www)",
+        "week_start": "Monday of the ISO week (YYYY-MM-DD)",
+        "days_in_data": "days of history falling in this week (7 except boundary weeks)",
+        "active_users": "distinct users with activity in the week",
+        "avg_daily_health_score": "mean daily 0-100 score (0.4*steps + 0.3*sleep + 0.3*RHR components)",
+        "avg_rolling_30d_score": "mean of the per-user trailing 30-day score over the week's user-days",
+        "avg_steps": "mean daily steps in the week",
+        "hit_step_goal_rate": "share of user-days with steps >= 10000 (0..1)"
+      },
+      "bytes": 20092,
+      "sha256": "cb3005e9655dd19e"
+    },
+    {
+      "file": "hr_distribution.json",
+      "description": "Heart-rate distributions: histogram of daily resting HR (2-bpm buckets) and the diurnal intraday HR curve (avg + p10/p50/p90 per hour of day).",
+      "mirrors": "resting_hr: fct_daily_activity.resting_hr. intraday: the raw intraday_hr source table (declared in dbt _sources.yml; no mart is built on it — documented deviation)",
+      "produced_by": "generator daily_activity + intraday_hr -> numpy histogram / percentiles",
+      "rows": {
+        "resting_hr_histogram": 31,
+        "intraday_hr_by_hour": 24
+      },
+      "schema": {
+        "resting_hr_histogram[]": "bpm_from, bpm_to, label, count (user-days), share (0..1)",
+        "intraday_hr_by_hour[]": "hour (0-23), avg_hr, p10, p50, p90 (bpm)"
+      },
+      "bytes": 7194,
+      "sha256": "d10f29e18041ced6"
+    },
+    {
+      "file": "sleep_quality.json",
+      "description": "Sleep quality: histogram of nightly sleep duration (30-min buckets) and average sleep + stage breakdown + restorative ratio by day of week.",
+      "mirrors": "fct_daily_activity sleep columns (incl. int_activity_enriched.restorative_sleep_ratio)",
+      "produced_by": "generator daily_activity -> mirrored dbt logic in pandas -> histogram / groupby(weekday)",
+      "rows": {
+        "duration_histogram": 16,
+        "avg_sleep_by_day_of_week": 7
+      },
+      "schema": {
+        "duration_histogram[]": "minutes_from, minutes_to, label (hours), count (user-days), share (0..1)",
+        "avg_sleep_by_day_of_week[]": "dow (0=Mon), day, avg_sleep_hours, avg_deep/rem/light_minutes, avg_restorative_sleep_ratio"
+      },
+      "bytes": 3945,
+      "sha256": "88aa5e88341463bd"
+    },
+    {
+      "file": "user_cohorts.json",
+      "description": "Monthly active users segmented by membership tier as of month end (point-in-time SCD2 resolution). Replaces the signup-cohort retention grid, which is degenerate here: all users share one signup_date. Tiers only upgrade over time in this synthetic world (free -> plus -> pro), so the mix shifts toward paid tiers.",
+      "mirrors": "dim_user_scd2 (valid_from/valid_to span logic) point-in-time joined to fct_daily_activity monthly actives",
+      "produced_by": "generator user_attr_history + daily_activity -> SCD2 spans in pandas -> as-of month-end segmentation",
+      "rows": {
+        "monthly_active_users_by_tier": 54
+      },
+      "schema": {
+        "monthly_active_users_by_tier[]": "month (YYYY-MM), tier (free|plus|pro), active_users (distinct users active that month holding that tier at month end)"
+      },
+      "bytes": 5372,
+      "sha256": "819f23212542351b"
+    },
+    {
+      "file": "body_scans.json",
+      "description": "InBody-style body-composition trend by month: scan volume plus average weight, BMI, body-fat %, muscle mass, and visceral fat rating.",
+      "mirrors": "fct_body_scan (passthrough of stg_body_scan) aggregated to one row per scan month",
+      "produced_by": "generator body_scan -> groupby(month of scan_date)",
+      "rows": {
+        "rows": 18
+      },
+      "schema": {
+        "month": "YYYY-MM",
+        "scans": "scan events in the month",
+        "users_scanned": "distinct users scanned",
+        "avg_weight_kg": "mean weight (kg)",
+        "avg_bmi": "mean BMI",
+        "avg_body_fat_pct": "mean body-fat %",
+        "avg_muscle_mass_kg": "mean skeletal muscle mass (kg)",
+        "avg_visceral_fat": "mean visceral fat rating"
+      },
+      "bytes": 4147,
+      "sha256": "939cbdf43fccd863"
+    },
+    {
+      "file": "nutrition_balance.json",
+      "description": "Monthly nutrition logging: share of users logging, meals per logged day, average intake vs expenditure (calorie balance) and macro grams on logged days. Added beyond the requested list so every mart is represented (fct_nutrition was otherwise uncovered).",
+      "mirrors": "fct_nutrition (int_nutrition_daily rollup + calories_burned join) aggregated to month",
+      "produced_by": "generator nutrition_log + daily_activity -> mirrored fct_nutrition in pandas -> groupby(month)",
+      "rows": {
+        "rows": 18
+      },
+      "schema": {
+        "month": "YYYY-MM",
+        "logging_users": "distinct users with >= 1 logged day in the month",
+        "logging_user_share": "logging_users / monthly active users (0..1)",
+        "avg_meals_per_logged_day": "mean meals_logged per user-day with logs",
+        "avg_calories_consumed": "mean daily kcal consumed on logged days",
+        "avg_calories_burned": "mean daily kcal burned on those same user-days",
+        "avg_calorie_balance": "mean (consumed - burned) on logged days",
+        "avg_protein_g / avg_carbs_g / avg_fat_g": "mean daily macro grams on logged days"
+      },
+      "bytes": 5797,
+      "sha256": "f11892ad4a907c33"
+    },
+    {
+      "file": "ab_test.json",
+      "description": "The repo's real A/B test (notification template A vs B): observed counts and rates, z-test and Welch t-test with 95% CIs, required sample size and achieved power, plus the two result plots' underlying series (rate bars with Wald CIs; power-vs-n curve).",
+      "mirrors": "analysis/ab_test/results.md, recomputed bit-for-bit from the seeded experiment_assignment table using the repo's own analysis/ab_test/stats.py",
+      "produced_by": "generator experiment_assignment -> repo stats module -> summary + plot series",
+      "rows": {
+        "power_curve": 59,
+        "engagement_by_variant": 2
+      },
+      "schema": {
+        "experiment": "design metadata incl. synthetic ground truth (base rate 18%, true lift +3pp)",
+        "observed": "per-variant n / engaged / rate and absolute difference",
+        "tests": "z and Welch t statistics, p-values, 95% CIs, decision",
+        "power": "required n per group for MDE=3pp @ power 0.8, achieved power at actual n",
+        "plot_series.engagement_by_variant[]": "variant, rate, ci95_halfwidth (Wald)",
+        "plot_series.power_curve[]": "n_per_group (100..5900 step 100), power at designed MDE"
+      },
+      "bytes": 6432,
+      "sha256": "d684a74eda5c6e24"
+    },
+    {
+      "file": "pipeline_stats.json",
+      "description": "Static platform facts for dashboard stat tiles: rows generated per table, dbt model/test/source counts by kind, Airflow DAGs, Makefile targets, compose files, ADRs, pytest coverage, and the tech stack.",
+      "mirrors": "no mart - repository metadata (file inspection at the pinned commit) + this run's generator output row counts",
+      "produced_by": "static analysis of the repo + len() of each generated table",
+      "rows": {
+        "rows": 1,
+        "shape": "single object"
+      },
+      "schema": {
+        "generator": "run scale (seed/users/months/date span) and exact per-table row counts",
+        "dbt": "model, snapshot, seed, source, and data-test counts (schema tests counted per column/model entry, plus singular tests)",
+        "orchestration": "Airflow DAG count and ids",
+        "platform": "Makefile targets, compose files, ADRs, pytest functions, stack list"
+      },
+      "bytes": 1972,
+      "sha256": "e02cb5643d759030"
+    }
+  ]
+}
