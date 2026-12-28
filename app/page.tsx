@@ -20,11 +20,23 @@ function hasShot(name: string) {
 
 const WORK: { title: string; desc: ReactNode; chips: string[] }[] = [
   {
+    title: "Engineering Lead",
+    desc: (
+      <>
+        Leading four engineers since August 2026. 94% of the first-quarter roadmap shipped: card payments, meal and
+        exercise planners, and a new biological age model two months early. Servers cut from three to two, with
+        zero-downtime deploys.
+      </>
+    ),
+    chips: ["Roadmap", "Architecture", "AWS"],
+  },
+  {
     title: "Wearables Data Engine",
     desc: (
       <>
         13,000+ lines of Python normalizing Rook and Spike payloads from Apple Health, Health Connect, Samsung
-        Health, and Whoop into daily metrics and activity points. 10,000+ records a day, 1M+ accumulated.
+        Health, and WHOOP into daily metrics and activity points. 30,000+ wearable record updates a day from
+        400+ members who sync daily.
       </>
     ),
     chips: ["Python", "PostgreSQL", "FCM"],
@@ -86,18 +98,19 @@ const SKILLS: { group: string; items: string[] }[] = [
   { group: "Languages", items: ["Python", "SQL", "TypeScript", "JavaScript"] },
   {
     group: "Data Engineering",
-    items: ["ETL", "dbt", "Airflow", "Kafka", "PySpark", "star schemas", "SCD2", "data quality"],
+    items: ["ETL", "dbt", "Airflow", "Kafka", "PySpark", "star schemas", "SCD2", "idempotent ingestion", "data quality"],
   },
   { group: "Databases", items: ["PostgreSQL (Aurora)", "BigQuery", "SQLite", "Supabase", "Neon"] },
   {
     group: "Cloud & DevOps",
-    items: ["AWS (S3, CloudFront, EC2, RDS)", "Docker", "GitHub Actions", "Vercel"],
+    items: ["AWS (S3, CloudFront, EC2, RDS)", "Docker", "Linux", "GitHub Actions", "Vercel"],
   },
   { group: "Backend", items: ["Node.js", "Express", "FastAPI", "REST", "JWT", "webhooks"] },
   { group: "BI & Frontend", items: ["Power BI", "React 19", "Next.js", "Streamlit"] },
-  { group: "Analytics", items: ["A/B testing", "power analysis", "KPI design"] },
+  { group: "Analytics", items: ["A/B testing", "power analysis", "KPI design", "model backtesting"] },
+  { group: "Leadership", items: ["roadmap planning", "delivery", "code review", "vendor management"] },
   { group: "AI Integration", items: ["Gemini", "OpenAI", "Anthropic APIs"] },
-  { group: "Spoken", items: ["Arabic (native)", "English (fluent)"] },
+  { group: "Spoken", items: ["Arabic (native)", "English (IELTS 8.0)"] },
 ];
 
 const MINI = [
@@ -149,7 +162,7 @@ export default function Home() {
         <div className="container hero-grid">
           <div>
             <p className="hero-kicker rev" style={{ ["--d" as string]: 0 }}>
-              Data &amp; Automation Engineer
+              Lead Engineer, health-tech
             </p>
             <h1 className="hero-name rev" style={{ ["--d" as string]: 1 }}>
               Abderrahman
@@ -158,9 +171,10 @@ export default function Home() {
               <span className="caret" aria-hidden="true" />
             </h1>
             <p className="hero-tag rev" style={{ ["--d" as string]: 2 }}>
-              I build the <em className="em">pipelines</em>, <em className="em">automation</em>, and{" "}
-              <em className="em">dashboards</em> behind a health-tech platform processing 10,000+ wearable records
-              a day. Based in Cairo, open to Gulf relocation.
+              I lead engineering at a Cairo health-tech startup, and I still build: the{" "}
+              <em className="em">data engine</em>, the <em className="em">backend</em>, and the{" "}
+              <em className="em">dashboards</em> behind wellness programs for 15+ companies and 1,000+ members,
+              with 30,000+ wearable record updates a day.
             </p>
             <p className="hero-links rev" style={{ ["--d" as string]: 3 }}>
               <a href={GH} target="_blank" rel="noreferrer">
@@ -211,15 +225,20 @@ export default function Home() {
           <div className="about-grid">
             <p className="about-lead">
               Three years into building <em className="em">production systems</em> at BytePlus Life, a Cairo
-              health-tech startup: a wearables data engine that has accumulated over a million records, a
-              63-endpoint operations API, a persona-based notification engine in Arabic and English, and the live
-              operations dashboard the company runs on. Alongside it: a B.Sc. in Artificial Intelligence from
-              Cairo University, ECPC 2023, and a stream of shipped side projects.
+              health-tech startup. I built its wearables data engine, a 63-endpoint operations API, a persona-based
+              notification engine in Arabic and English, and the live operations dashboard the company runs on.
+              Since August 2026 I lead the engineering team and own architecture, infrastructure, security, and
+              delivery. Alongside it: a B.Sc. in Artificial Intelligence from Cairo
+              University, ECPC 2023, and a stream of shipped side projects.
             </p>
             <div className="about-side">
               <div>
-                <b>BytePlus Life (Byte+)</b>
-                Jan 2024 to Present
+                <b>Lead Engineer, BytePlus Life</b>
+                Aug 2026 to Present
+              </div>
+              <div>
+                <b>Data &amp; Automation Engineer</b>
+                BytePlus Life, Jan 2024 to Jul 2026
               </div>
               <div>
                 <b>B.Sc. Artificial Intelligence</b>
@@ -249,8 +268,8 @@ export default function Home() {
 
           <StatTiles
             items={[
-              { value: 10000, unit: "+", label: "wearable records a day" },
-              { value: 1000000, unit: "+", label: "records accumulated" },
+              { value: 30000, unit: "+", label: "wearable record updates a day" },
+              { value: 1800000, unit: "+", label: "records stored" },
               { value: 63, label: "REST endpoints, operations API" },
               { value: 200, unit: "+", label: "automated API checks" },
             ]}
@@ -462,7 +481,7 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="chips">
-                  {["Express 5", "Supabase", "Vercel"].map((c) => (
+                  {["Express 5", "Node.js", "AWS"].map((c) => (
                     <span className="chip" key={c}>
                       {c}
                     </span>
@@ -490,7 +509,7 @@ export default function Home() {
                   </div>
                 </div>
                 <p>
-                  The study-plan app I actually use: phases, daily check-ins, streaks, metrics, viewer mode.
+                  A study-plan app I built: phases, daily check-ins, streaks, metrics, viewer mode.
                   Vanilla JavaScript and Supabase, no framework.
                 </p>
                 <div className="chips">
@@ -558,8 +577,9 @@ export default function Home() {
             <span className="rule" aria-hidden="true" />
           </div>
           <p className="contact-lead">
-            Open to Data Engineer, Data Analyst, and Backend roles in <em className="em">Cairo or the Gulf</em>{" "}
-            (can relocate within 30 days).
+            Open to interesting data, backend, and engineering leadership work in{" "}
+            <em className="em">Cairo or the Gulf</em>. Building with wearables or health data? Even better, write to
+            me.
           </p>
           <div className="contact-rows">
             <a href="mailto:arlabib1192002@gmail.com">

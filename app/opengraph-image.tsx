@@ -4,7 +4,7 @@ import path from "node:path";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Abderrahman Labib, Data & Automation Engineer";
+export const alt = "Abderrahman Labib, Lead Engineer";
 
 type OgFont = {
   name: string;
@@ -83,7 +83,7 @@ export default async function OpengraphImage() {
               textTransform: "uppercase",
             }}
           >
-            Data &amp; Automation Engineer
+            Lead Engineer, health-tech
           </div>
           <div
             style={{
@@ -119,7 +119,7 @@ export default async function OpengraphImage() {
             color: "#9AAFA9",
           }}
         >
-          <span>Cairo · open to Gulf relocation</span>
+          <span>Cairo, Egypt</span>
           <span>github.com/labib2002</span>
         </div>
       </div>

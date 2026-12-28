@@ -27,20 +27,20 @@ const plexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
-  title: "Abderrahman Labib | Data & Automation Engineer",
+  title: "Abderrahman Labib | Lead Engineer, Health-Tech",
   description:
-    "Data & Automation Engineer in Cairo: pipelines, automation, and dashboards behind a health-tech platform processing 10,000+ wearable records a day. Open to Gulf relocation.",
+    "Lead Engineer in Cairo: the data engine, backend, and dashboards behind wellness programs for 15+ companies and 1,000+ members, with 30,000+ wearable record updates a day.",
   openGraph: {
-    title: "Abderrahman Labib | Data & Automation Engineer",
+    title: "Abderrahman Labib | Lead Engineer, Health-Tech",
     description:
-      "Pipelines, automation, and dashboards behind a health-tech platform processing 10,000+ wearable records a day. Based in Cairo, open to Gulf relocation.",
+      "The data engine, backend, and dashboards behind wellness programs for 15+ companies and 1,000+ members, with 30,000+ wearable record updates a day.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abderrahman Labib | Data & Automation Engineer",
+    title: "Abderrahman Labib | Lead Engineer, Health-Tech",
     description:
-      "Pipelines, automation, and dashboards behind a health-tech platform processing 10,000+ wearable records a day.",
+      "The data engine, backend, and dashboards behind wellness programs for 15+ companies and 1,000+ members, with 30,000+ wearable record updates a day.",
   },
 };
 
