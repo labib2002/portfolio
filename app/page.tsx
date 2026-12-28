@@ -459,11 +459,6 @@ export default function Home() {
               <div className="proj-body" style={{ paddingTop: 26 }}>
                 <div className="proj-top">
                   <h3>WhatsApp Agent Inbox</h3>
-                  <div className="proj-links">
-                    <a href={`${GH}/wa-webhook`} target="_blank" rel="noreferrer">
-                      Code ↗
-                    </a>
-                  </div>
                 </div>
                 <p>
                   WhatsApp Business Cloud webhook and agent inbox: raw-byte signature verification, idempotent
