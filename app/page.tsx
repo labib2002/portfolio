@@ -25,7 +25,8 @@ const WORK: { title: string; desc: ReactNode; chips: string[] }[] = [
       <>
         Leading four engineers since August 2026. 94% of the first-quarter roadmap shipped: card payments, meal and
         exercise planners, and a new biological age model two months early. Servers cut from three to two, with
-        zero-downtime deploys.
+        zero-downtime deploys. The next backend release passed load tests at 46,000+ active members with no failed
+        requests.
       </>
     ),
     chips: ["Roadmap", "Architecture", "AWS"],
