@@ -25,7 +25,7 @@ const WORK: { title: string; desc: ReactNode; chips: string[] }[] = [
       <>
         Leading four engineers since August 2026. First-quarter roadmap over-delivered: card payments, meal and
         exercise planners, and a new biological age model two months early. Servers cut from three to two, with
-        zero-downtime deploys. Backend rebuilt and load-tested at 46,000+ active members with no failed requests.
+        zero-downtime deploys. Backend rebuilt and load-tested at 46,900 simulated active users with no failed requests.
       </>
     ),
     chips: ["Roadmap", "Architecture", "AWS"],
@@ -36,7 +36,7 @@ const WORK: { title: string; desc: ReactNode; chips: string[] }[] = [
       <>
         13,000+ lines of Python normalizing Rook and Spike payloads from Apple Health, Health Connect, Samsung
         Health, and WHOOP into daily metrics and activity points. 30,000+ wearable record updates a day from
-        400+ members who sync daily.
+        400+ users who sync daily.
       </>
     ),
     chips: ["Python", "PostgreSQL", "FCM"],
@@ -45,8 +45,8 @@ const WORK: { title: string; desc: ReactNode; chips: string[] }[] = [
     title: "Operations API",
     desc: (
       <>
-        63 REST endpoints and 17 tables covering the full B2B client lifecycle, tested by 200+ checks against
-        in-process Postgres plus 60+ live staging end-to-end checks.
+        210+ REST endpoints covering the full B2B client lifecycle: contracts, onboarding, programs and invoices.
+        Backed by 1,400+ automated tests.
       </>
     ),
     chips: ["Node.js", "Express", "PostgreSQL"],
@@ -225,7 +225,7 @@ export default function Home() {
           <div className="about-grid">
             <p className="about-lead">
               Three years into building <em className="em">production systems</em> at BytePlus Life, a Cairo
-              health-tech startup. I built its wearables data engine, a 63-endpoint operations API, a persona-based
+              health-tech startup. I built its wearables data engine, a 210-endpoint operations API, a persona-based
               notification engine in Arabic and English, and the live operations dashboard the company runs on.
               Since August 2026 I lead the engineering team and own architecture, infrastructure, security, and
               delivery. Alongside it: a B.Sc. in Artificial Intelligence from Cairo
@@ -270,8 +270,8 @@ export default function Home() {
             items={[
               { value: 30000, unit: "+", label: "wearable record updates a day" },
               { value: 1800000, unit: "+", label: "records stored" },
-              { value: 63, label: "REST endpoints, operations API" },
-              { value: 200, unit: "+", label: "automated API checks" },
+              { value: 210, unit: "+", label: "REST endpoints, operations API" },
+              { value: 1400, unit: "+", label: "automated tests" },
             ]}
           />
 
