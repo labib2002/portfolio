@@ -29,18 +29,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: "Abderrahman Labib | Lead Engineer, Health-Tech",
   description:
-    "Lead Engineer in Cairo: the data engine, backend, and dashboards behind wellness programs for 15+ companies and 1,000+ members, with 30,000+ wearable record updates a day.",
+    "Lead Engineer in Cairo: the data engine, backend, and dashboards behind wellness programs for 15+ companies and about 800 users, with 30,000+ wearable record updates a day.",
   openGraph: {
     title: "Abderrahman Labib | Lead Engineer, Health-Tech",
     description:
-      "The data engine, backend, and dashboards behind wellness programs for 15+ companies and 1,000+ members, with 30,000+ wearable record updates a day.",
+      "The data engine, backend, and dashboards behind wellness programs for 15+ companies and about 800 users, with 30,000+ wearable record updates a day.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Abderrahman Labib | Lead Engineer, Health-Tech",
     description:
-      "The data engine, backend, and dashboards behind wellness programs for 15+ companies and 1,000+ members, with 30,000+ wearable record updates a day.",
+      "The data engine, backend, and dashboards behind wellness programs for 15+ companies and about 800 users, with 30,000+ wearable record updates a day.",
   },
 };
 
