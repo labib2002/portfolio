@@ -173,7 +173,7 @@ export default function Home() {
             <p className="hero-tag rev" style={{ ["--d" as string]: 2 }}>
               I lead engineering at a Cairo health-tech startup, and I still build: the{" "}
               <em className="em">data engine</em>, the <em className="em">backend</em>, and the{" "}
-              <em className="em">dashboards</em> behind wellness programs for 15+ companies and 1,000+ members,
+              <em className="em">dashboards</em> behind wellness programs for 15+ companies and about 800 users,
               with 30,000+ wearable record updates a day.
             </p>
             <p className="hero-links rev" style={{ ["--d" as string]: 3 }}>
